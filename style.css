@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: url("bg.jpg"); 
+    background-size: 100% 100%;
+
+}
+nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 20px;
+}
+.logo{
+    color:white;
+    font-size:40px;
+}
+
+.select-box{
+    width:200px;
+    height:200px;
+    top: 0px;
+    position:absolute;
+    right:60px;
+}
+.select-heading{
+    background-color: aliceblue;
+    width:100%;
+    display:flex;
+    padding:10px;
+    font-size: 20px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.select-heading img{
+    transition: all 0.3s;
+}
+.options{
+    width: 100%;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    background-color: rgba(240,248,255,0.838);
+    margin-top: 20px;
+    text-align: center;
+    padding:10px;
+    font-size:  20px; 
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    display:none;
+
+}
+.active-options{
+    display:flex;
+}
+.rotate{
+    transform: rotate(180deg);
+   
+}
+.option{
+    border-radius: 20px;  
+    padding:10px;
+    transition: all 0.4s;
+    cursor: pointer;
+}
+.option:hover{
+    background-color: aliceblue;
+    letter-spacing: 1px;
+}
+ .right-nav{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    position:relative;
+} 
+
+main{
+    width:100%;
+    height: calc(100%- 80px);
+    position:relative;
+
+}
+.chat-box {
+    position: absolute;
+    width: 30%;
+    height: 80%;
+    bottom: 10%;
+    right: 5%;
+    background-color: rgba(175, 40, 40, 0.457);
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    border: 2px solid white;
+    z-index: 1000; /* Ensures the chat box is layered on top */
+    margin-top: 30px;
+}
+
